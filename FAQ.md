@@ -1,7 +1,7 @@
 # FAQ
 
 ## What is http-server?
-A CLI tool for http server.
+Http Server
 
 ## Dependencies?
 Python stdlib only.
