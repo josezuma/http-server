@@ -1,7 +1,10 @@
 # FAQ
 
 ## What is http-server?
-Minimal HTTP static file server
+A CLI tool for http server.
 
 ## Dependencies?
 Python stdlib only.
+
+## Author
+Jose Zuma
